@@ -10,8 +10,6 @@ Register your bot user with [NickServ](https://freenode.net/faq.shtml#userregist
             "#angular-irc": "#angularjs"  //leftone is slack rightone irc
         },
             "ircOptions": { //HERE are options for connecting to irc.
-          "floodProtection": false,
-          "floodProtectionDelay": 1000,
             "userName": "IRC-BOT-NAME",
             "password": "foobar",
             "debug": true
